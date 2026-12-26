@@ -5,7 +5,7 @@ Please Be Happy Access is a mod that makes Please Be Happy, the visual novel by 
 Speech and braille go through [Prism](https://github.com/ethindp/prism), which talks to NVDA, JAWS and other Windows screen readers, and falls back to Windows' built-in voices if no screen reader is running. Everything the mod says is also sent to your braille display. You play with the keyboard.
 
 - Join the Discord to chat, get help or report problems: <https://discord.gg/KNDXhztGGK>
-- Support shaysters on Ko-fi: <https://ko-fi.com/shaysters>
+- Support shaysters on Patreon: <https://patreon.com/ShayMods626>
 
 Status: version 1.0.1. Every part of the game is read and works from the keyboard. See [CHANGELOG.md](CHANGELOG.md) for what has changed.
 
