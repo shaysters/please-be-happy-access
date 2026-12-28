@@ -25,15 +25,15 @@ The mod runs on BepInEx 5 (64-bit), a mod loader. The installer sets it up for y
 1. Close Please Be Happy if it's running.
 2. Download **PleaseBeHappyAccessInstaller.exe** from the latest release: <https://github.com/shaysters/please-be-happy-access/releases/latest>
 3. Run it. It installs BepInEx 5.4.23.5 and the mod, and checks every download against a known checksum.
-   - Steam: it finds the game by itself.
-   - itch.io and GOG: it asks you to choose the game folder, the one that contains `PleaseBeHappy.exe`. The itch app installs games in `%APPDATA%\itch\apps` by default; the GOG Galaxy app in `C:\Program Files (x86)\GOG Galaxy\Games`. If you downloaded the itch.io zip, choose the folder inside it named like "Please Be Happy 2.0.6 - Windows", wherever you unpacked it. Keep that folder's path fairly short (for example `C:\Games`): very deep folders, over Windows' 260-character path limit, stop the mod loader from starting.
+   - It finds the game by itself, from Steam, the itch app, Epic, GOG, the Xbox app or another store, and also if you unpacked it in your Downloads, Desktop or Documents folder or in a folder called Games.
+   - If it can't find your copy, it asks you to choose the game folder, the one that contains `PleaseBeHappy.exe`. The itch app installs games in `%APPDATA%\itch\apps` by default; the GOG Galaxy app in `C:\Program Files (x86)\GOG Galaxy\Games`. If you downloaded the itch.io zip, choose the folder inside it named like "Please Be Happy 2.0.6 - Windows", wherever you unpacked it. Keep that folder's path fairly short (for example `C:\Games`): very deep folders, over Windows' 260-character path limit, stop the mod loader from starting.
 4. Start Please Be Happy as usual, from Steam, the itch app, GOG Galaxy or the game folder. You'll hear "Please Be Happy Access loaded" as the game starts.
 
 Windows SmartScreen may warn about an unrecognized app the first time; choose "More info", then "Run anyway". The installer is built on [Loadstone](https://github.com/bradjrenshaw/loadstone) by [Brad Renshaw](https://github.com/bradjrenshaw).
 
 ### The demo
 
-The mod works with the free demo too, from Steam or itch.io. The installer doesn't find the demo by itself: in the "Please Be Happy directory" box, choose Browse... and pick the demo's folder. On Steam that's:
+The mod works with the free demo too, from Steam or itch.io. The installer finds the demo by itself, like the full game, and lists each copy separately. If it doesn't, choose Browse... in the "Please Be Happy directory" box and pick the demo's folder. On Steam that's:
 
 ```
 C:\Program Files (x86)\Steam\steamapps\common\Please Be Happy Demo
@@ -41,7 +41,7 @@ C:\Program Files (x86)\Steam\steamapps\common\Please Be Happy Demo
 
 **Moving from the demo to the full game:** once you have the full game, run the installer again. It lists the demo copy (with the mod installed) and the full game separately; choose the full game and install. Then you can choose the demo copy and Uninstall, or keep it. The demo and the full game share their saves and settings, including the mod's settings, so nothing needs setting up again.
 
-**Adding the demo after the full game:** the installer can only add a folder it finds by itself or one you choose before installing anywhere, so once the mod is in the full game it can't add the demo. Either install the mod into the demo by hand (see "Installing by hand"), or uninstall from the full game, install into the demo with Browse..., then run the installer again for the full game.
+**Adding the demo after the full game:** run the installer again; it lists the demo too, and you can install into it. If it doesn't find your demo, it can't add it once the mod is in the full game, because you can only choose a folder before installing anywhere. In that case, either install the mod into the demo by hand (see "Installing by hand"), or uninstall from the full game, install into the demo with Browse..., then run the installer again for the full game.
 
 ### Updating
 

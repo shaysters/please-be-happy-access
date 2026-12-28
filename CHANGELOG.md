@@ -2,6 +2,10 @@
 
 All notable changes to Please Be Happy Access. Newest first.
 
+## Installer update, 2026-12-28
+
+- The installer now finds the game by itself from any store: Steam, the itch app, Epic, GOG, the Xbox app and others, and copies unpacked in Downloads, Desktop, Documents or a folder called Games. If you already have the installer, it offers to update itself the next time you run it. The mod itself hasn't changed.
+
 ## 1.0.1 (2026-11-06)
 
 ### Fixed

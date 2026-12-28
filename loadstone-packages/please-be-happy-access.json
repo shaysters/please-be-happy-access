@@ -12,7 +12,9 @@
     "steam": "supported",
     "itch": "supported",
     "standalone": "supported",
-    "gog": "untested"
+    "gog": "untested",
+    "epic": "untested",
+    "gamepass": "untested"
   },
   "dependencies": [
     {

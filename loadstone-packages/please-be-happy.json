@@ -8,6 +8,10 @@
       "appId": 844670,
       "dirName": "Please Be Happy"
     },
+    "standalone": {
+      "searchDownloads": true,
+      "searchStores": true
+    },
     "markers": [
       "PleaseBeHappy.exe"
     ]
