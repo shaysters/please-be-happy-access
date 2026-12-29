@@ -201,3 +201,5 @@ The installer is built on [Loadstone](https://github.com/bradjrenshaw/loadstone)
 The mod is loaded by [BepInEx](https://github.com/BepInEx/BepInEx), under the LGPL-2.1 license.
 
 Please Be Happy is made by Studio Élan. This mod isn't affiliated with or endorsed by them.
+
+The mod is under the [MIT license](https://github.com/shaysters/please-be-happy-access/blob/main/LICENSE): you may use, change and share it, as long as the copyright notice and the license stay with it. Parts made by other people, such as Prism, keep their own licenses.
