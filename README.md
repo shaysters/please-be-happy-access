@@ -108,7 +108,11 @@ Notes:
 - Tabs that are mostly text, such as Help's QUICK TIPS and CONTROLS, read their text when they open. In Extras, locked entries are counted, for example "??? Locked! (46 of these)".
 - In the backlog, the mod starts on the newest line. Up goes back through earlier lines; Enter on a line goes back to that point in the story.
 - On the location map, each place is read by name, then its icons: who you'll meet there ("someone you haven't met" if you don't know their name yet), whether it's the main story, a new story or a story that continues, and whether going there takes time. For example "Hataitai Park, button, Lena, a new story, takes time". Places you can't go to are read as unavailable.
-- The quick menu (Backspace) says "Quick menu" and moves the keyboard to its first button. Up and Down move through Log, Q.Save, Q.Load, Skip, Auto, Options and Menu; Enter uses one without moving the story on. Backspace hides it again, and r repeats the last line while it's open.
+- The quick menu says "Quick menu" when it opens, and moves the keyboard to its first button.
+  - Backspace: open it, or hide it again.
+  - Up and Down: move through Log, Q.Save, Q.Load, Skip, Auto, Options and Menu.
+  - Enter: use one without moving the story on.
+  - r: repeat the last line while it's open.
 - In the Extras gallery, opening an unlocked picture reads its title and describes it. Pictures with several pages say which page you're on, for example "Page 2 of 4", and [ and ] turn the pages. Escape closes the picture and goes back to the gallery.
 - Options opens on the open tab's first setting and says which tab it is. Up goes to the tab row (BASIC, TEXT, SOUND, VOICE); Enter on a tab opens it and moves to its first setting.
 - Groups of choices, such as Music Cues, say the row, the choice and what's currently chosen.
@@ -123,7 +127,13 @@ Notes:
 
 ## Settings
 
-Choose **Accessibility** on the title menu (after Help), or press m anywhere, to open the mod's settings. Use Up and Down to move, and Enter, Space, Left or Right to change a setting. Escape or m closes it. While it's open, the game ignores your keys. Changes are saved immediately, inside the game; there's no file to edit.
+Choose **Accessibility** on the title menu (after Help), or press m anywhere, to open the mod's settings.
+
+- Up and Down: move.
+- Enter, Space, Left or Right: change a setting.
+- Escape or m: close it.
+
+While it's open, the game ignores your keys. Changes are saved immediately, inside the game; there's no file to edit.
 
 - **Read voiced lines** (on by default): read lines that have voice acting. Turn it off to hear only the voice actor on those lines.
 - **Describe backgrounds and illustrations as they appear** (on by default). The d key still describes the scene when this is off.
